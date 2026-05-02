@@ -1,0 +1,18 @@
+{
+  "baseline_dchi": -2.652263057051907,
+  "stress_1pct": {
+    "feasible": 38,
+    "broken": 38,
+    "rate": 1.0
+  },
+  "stress_5pct": {
+    "feasible": 65,
+    "broken": 65,
+    "rate": 1.0
+  },
+  "stress_10pct": {
+    "feasible": 23,
+    "broken": 23,
+    "rate": 1.0
+  }
+}
