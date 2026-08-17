@@ -1,0 +1,12 @@
+{
+  "n_in_K": 30,
+  "n_out_K": 20,
+  "all_N_pos_in_K": 30,
+  "all_N_pos_out_K": 20,
+  "all_N_pos_in_K_frac": 1.0,
+  "all_N_pos_out_K_frac": 1.0,
+  "median_eps_b_in_K": 1.0979925569066775,
+  "median_eps_e_in_K": 0.15594370127518142,
+  "median_wedge_norm_in_K": 0.22053769731002013,
+  "elapsed_s": 90.89135313034058
+}

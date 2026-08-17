@@ -1,0 +1,32 @@
+{
+  "scenarios": [
+    "C"
+  ],
+  "dims": [
+    [
+      2,
+      2
+    ]
+  ],
+  "strategies": [
+    "random",
+    "concentrated_basket"
+  ],
+  "restarts": 1,
+  "max_evals": 500,
+  "counterexample_found_anywhere": false,
+  "by_run": [
+    {
+      "scenario": "C",
+      "n_V": 2,
+      "n_H": 2,
+      "global_best_obj": 3.9785331950041754e-05,
+      "counterexample_found": false,
+      "global_best_meta": {
+        "strategy": "concentrated_basket",
+        "restart": 0,
+        "seed": 2583485201
+      }
+    }
+  ]
+}

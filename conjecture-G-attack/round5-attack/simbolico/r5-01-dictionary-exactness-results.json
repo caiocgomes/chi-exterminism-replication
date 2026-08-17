@@ -1,0 +1,3106 @@
+{
+ "M1_block": [
+  [
+   "D2",
+   2,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   2,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   2,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   2,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   2,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   2,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   2,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   2,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   2,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   2,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   2,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   2,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   2,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   2,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   2,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   2,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   2,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   2,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   2,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   2,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   2,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   2,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   2,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   2,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   2,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   2,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   2,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   2,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   2,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   2,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   2,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   2,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   2,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   2,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   2,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   2,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   3,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   3,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   3,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   3,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   3,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   3,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   3,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   3,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   3,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   3,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   3,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   3,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   3,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   3,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   3,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   3,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   3,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   3,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   3,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   3,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   3,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   3,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   3,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   3,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   3,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   3,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   3,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   3,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   3,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   3,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   3,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   3,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   3,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   3,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   3,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   3,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   4,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   4,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   4,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   4,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   4,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   4,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   4,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   4,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   4,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   4,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   4,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   4,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   4,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   4,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   4,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   4,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   4,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   4,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   4,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   4,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   4,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   4,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   4,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   4,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   4,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   4,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   4,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   4,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   4,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   4,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   4,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   4,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   4,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   4,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   4,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   4,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   5,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   5,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   5,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   5,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   5,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   5,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   5,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   5,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   5,
+   2,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   5,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   5,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   5,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   5,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   5,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   5,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   5,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   5,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   5,
+   3,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   5,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   5,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   5,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   5,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   5,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   5,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   5,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   5,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   5,
+   4,
+   "OK",
+   0
+  ],
+  [
+   "D2",
+   5,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D3",
+   5,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D5",
+   5,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D6",
+   5,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D7",
+   5,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D4",
+   5,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D5_at_equil",
+   5,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D6_at_equil",
+   5,
+   5,
+   "OK",
+   0
+  ],
+  [
+   "D1_at_equil",
+   5,
+   5,
+   "OK",
+   0
+  ]
+ ],
+ "M2_expansion": [
+  [
+   "SKIPPED",
+   2,
+   "blowup",
+   0,
+   0,
+   ""
+  ]
+ ],
+ "M3_rational": [
+  [
+   "F1_sanity",
+   2,
+   "OK",
+   2,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   2,
+   "OK",
+   2,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   2,
+   "OK",
+   2,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   2,
+   "OK",
+   2,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   2,
+   "OK",
+   2,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   2,
+   "OK",
+   2,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   2,
+   "OK",
+   4,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   2,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   2,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   2,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   2,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   2,
+   "OK",
+   2,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   2,
+   "OK",
+   2,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   2,
+   "OK",
+   2,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   2,
+   "OK",
+   2,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   2,
+   "OK",
+   2,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   2,
+   "OK",
+   2,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   2,
+   "OK",
+   4,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   2,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   2,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   2,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   2,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   2,
+   "OK",
+   2,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   2,
+   "OK",
+   2,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   2,
+   "OK",
+   2,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   2,
+   "OK",
+   2,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   2,
+   "OK",
+   2,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   2,
+   "OK",
+   2,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   2,
+   "OK",
+   4,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   2,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   2,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   2,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   2,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   2,
+   "OK",
+   2,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   2,
+   "OK",
+   2,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   2,
+   "OK",
+   2,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   2,
+   "OK",
+   2,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   2,
+   "OK",
+   2,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   2,
+   "OK",
+   2,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   2,
+   "OK",
+   4,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   2,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   2,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   2,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   2,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   2,
+   "OK",
+   2,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   2,
+   "OK",
+   2,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   2,
+   "OK",
+   2,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   2,
+   "OK",
+   2,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   2,
+   "OK",
+   2,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   2,
+   "OK",
+   2,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   2,
+   "OK",
+   4,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   2,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   2,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   2,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   2,
+   "OK",
+   2,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   2,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   3,
+   "OK",
+   3,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   3,
+   "OK",
+   3,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   3,
+   "OK",
+   3,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   3,
+   "OK",
+   3,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   3,
+   "OK",
+   3,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   3,
+   "OK",
+   3,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   3,
+   "OK",
+   9,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   3,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   3,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   3,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   3,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   3,
+   "OK",
+   3,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   3,
+   "OK",
+   3,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   3,
+   "OK",
+   3,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   3,
+   "OK",
+   3,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   3,
+   "OK",
+   3,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   3,
+   "OK",
+   3,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   3,
+   "OK",
+   9,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   3,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   3,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   3,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   3,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   3,
+   "OK",
+   3,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   3,
+   "OK",
+   3,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   3,
+   "OK",
+   3,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   3,
+   "OK",
+   3,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   3,
+   "OK",
+   3,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   3,
+   "OK",
+   3,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   3,
+   "OK",
+   9,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   3,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   3,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   3,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   3,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   3,
+   "OK",
+   3,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   3,
+   "OK",
+   3,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   3,
+   "OK",
+   3,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   3,
+   "OK",
+   3,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   3,
+   "OK",
+   3,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   3,
+   "OK",
+   3,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   3,
+   "OK",
+   9,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   3,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   3,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   3,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   3,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   3,
+   "OK",
+   3,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   3,
+   "OK",
+   3,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   3,
+   "OK",
+   3,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   3,
+   "OK",
+   3,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   3,
+   "OK",
+   3,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   3,
+   "OK",
+   3,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   3,
+   "OK",
+   9,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   3,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   3,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   3,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   3,
+   "OK",
+   3,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   3,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   4,
+   "OK",
+   4,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   4,
+   "OK",
+   4,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   4,
+   "OK",
+   4,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   4,
+   "OK",
+   4,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   4,
+   "OK",
+   4,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   4,
+   "OK",
+   4,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   4,
+   "OK",
+   16,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   4,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   4,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   4,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   4,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   4,
+   "OK",
+   4,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   4,
+   "OK",
+   4,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   4,
+   "OK",
+   4,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   4,
+   "OK",
+   4,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   4,
+   "OK",
+   4,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   4,
+   "OK",
+   4,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   4,
+   "OK",
+   16,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   4,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   4,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   4,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   4,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   4,
+   "OK",
+   4,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   4,
+   "OK",
+   4,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   4,
+   "OK",
+   4,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   4,
+   "OK",
+   4,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   4,
+   "OK",
+   4,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   4,
+   "OK",
+   4,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   4,
+   "OK",
+   16,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   4,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   4,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   4,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   4,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   4,
+   "OK",
+   4,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   4,
+   "OK",
+   4,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   4,
+   "OK",
+   4,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   4,
+   "OK",
+   4,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   4,
+   "OK",
+   4,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   4,
+   "OK",
+   4,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   4,
+   "OK",
+   16,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   4,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   4,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   4,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   4,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   4,
+   "OK",
+   4,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   4,
+   "OK",
+   4,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   4,
+   "OK",
+   4,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   4,
+   "OK",
+   4,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   4,
+   "OK",
+   4,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   4,
+   "OK",
+   4,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   4,
+   "OK",
+   16,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   4,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   4,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   4,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   4,
+   "OK",
+   4,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   4,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   5,
+   "OK",
+   5,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   5,
+   "OK",
+   5,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   5,
+   "OK",
+   5,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   5,
+   "OK",
+   5,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   5,
+   "OK",
+   5,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   5,
+   "OK",
+   5,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   5,
+   "OK",
+   25,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   5,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   5,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   5,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   5,
+   "OK",
+   5,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   5,
+   "OK",
+   5,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   5,
+   "OK",
+   5,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   5,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   5,
+   "OK",
+   5,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   5,
+   "OK",
+   5,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   5,
+   "OK",
+   5,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   5,
+   "OK",
+   5,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   5,
+   "OK",
+   5,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   5,
+   "OK",
+   5,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   5,
+   "OK",
+   25,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   5,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   5,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   5,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   5,
+   "OK",
+   5,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   5,
+   "OK",
+   5,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   5,
+   "OK",
+   5,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   5,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ],
+  [
+   "F1_sanity",
+   5,
+   "OK",
+   5,
+   0,
+   "F1 by construction"
+  ],
+  [
+   "F2_sanity",
+   5,
+   "OK",
+   5,
+   0,
+   "F2 by construction"
+  ],
+  [
+   "D1",
+   5,
+   "OK",
+   5,
+   0,
+   "F1 at eta>0, eps>0"
+  ],
+  [
+   "D2",
+   5,
+   "OK",
+   5,
+   0,
+   "residual == (1+rH) eta lV R A_VH"
+  ],
+  [
+   "D3_equiv",
+   5,
+   "OK",
+   5,
+   0,
+   "D3_res == F5_res + eps AHV (qV - W A_VH qH)"
+  ],
+  [
+   "D3_at_equil",
+   5,
+   "OK",
+   5,
+   0,
+   "D3 exact at the F5 equilibrium"
+  ],
+  [
+   "D4",
+   5,
+   "OK",
+   25,
+   0,
+   "R - W = rV R A_VV W"
+  ],
+  [
+   "D5",
+   5,
+   "OK",
+   1,
+   0,
+   "residual == eta lV R A_VH qH"
+  ],
+  [
+   "D6",
+   5,
+   "OK",
+   1,
+   0,
+   "residual == eta lV (R-W) A_VH qH"
+  ],
+  [
+   "D7",
+   5,
+   "OK",
+   1,
+   0,
+   "exact all eta, eps"
+  ],
+  [
+   "D1_wrongF1",
+   5,
+   "OK",
+   5,
+   0,
+   "wrong_F1 residual = rV*(eta lV + eps pH AHV) R"
+  ],
+  [
+   "D2_wrongF1",
+   5,
+   "OK",
+   5,
+   0,
+   "wrong_F1 residual = (1+rH)(pV - eps pH AHV R) A_VH"
+  ],
+  [
+   "D3_wrongQH",
+   5,
+   "OK",
+   5,
+   0,
+   "wrong_qH residual = (1-LH) bH"
+  ],
+  [
+   "D6_wrongQH",
+   5,
+   "OK",
+   1,
+   0,
+   "D6 identity survives wrong_qH (F1+F6 only, eta-residual kept)"
+  ]
+ ],
+ "M4_numeric": {
+  "n_solved": 300,
+  "n_residuals_match": 300,
+  "worst_computed": {
+   "D1": 2.19824158875781e-14,
+   "D2": 0.6815394144224642,
+   "D3": 3.3306690738754696e-16,
+   "D4": 1.1102230246251565e-16,
+   "D5": 1.059339468590771,
+   "D6": 0.9517066382044813,
+   "D7": 1.27675647831893e-15
+  },
+  "worst_mismatch": 0.0,
+  "eps_0_corner": {
+   "n2_eta0.0": {
+    "D1_res": 0.6632594060797219,
+    "D2_res": 0.3737597273199832,
+    "D2_pred": 0.0,
+    "D5_res": 0.620374548158276,
+    "D5_pred": 0.0,
+    "D6_res": 0.620374548158276,
+    "D6_pred": 0.0,
+    "D7_res": 3.885780586188048e-16,
+    "D3_res": 2.220446049250313e-16,
+    "R_V_ok": true
+   },
+   "n2_eta0.5": {
+    "D1_res": 0.0,
+    "D2_res": 0.3936722746106238,
+    "D2_pred": 0.39367227461062376,
+    "D5_res": 0.5061678925958866,
+    "D5_pred": 0.5061678925958866,
+    "D6_res": 0.2643914798290243,
+    "D6_pred": 0.2643914798290242,
+    "D7_res": 1.1102230246251565e-16,
+    "D3_res": 1.1102230246251565e-16,
+    "R_V_ok": true
+   },
+   "n3_eta0.0": {
+    "D1_res": 0.4705518293005533,
+    "D2_res": 0.43217848377618906,
+    "D2_pred": 0.0,
+    "D5_res": 0.2576856435215692,
+    "D5_pred": 0.0,
+    "D6_res": 0.2576856435215692,
+    "D6_pred": 0.0,
+    "D7_res": 1.6653345369377348e-16,
+    "D3_res": 5.551115123125783e-17,
+    "R_V_ok": true
+   },
+   "n3_eta0.5": {
+    "D1_res": 5.551115123125783e-17,
+    "D2_res": 0.37063303718411644,
+    "D2_pred": 0.37063303718411644,
+    "D5_res": 0.7667673878843323,
+    "D5_pred": 0.7667673878843322,
+    "D6_res": 0.14256781042158806,
+    "D6_pred": 0.14256781042158811,
+    "D7_res": 0.0,
+    "D3_res": 1.1102230246251565e-16,
+    "R_V_ok": true
+   }
+  }
+ },
+ "GATE_PASS": true,
+ "runtime_s": 20.2
+}

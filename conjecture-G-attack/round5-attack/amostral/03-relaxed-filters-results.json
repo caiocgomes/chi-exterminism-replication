@@ -1,0 +1,79 @@
+{
+  "part_A": {
+    "floors": {
+      "1e-09": {
+        "extra_viable": 0,
+        "still_dying": 6750,
+        "n_viol_A": 0,
+        "n_viol_B": 0,
+        "n_viol_Q8": 0,
+        "rH_min": null,
+        "rH_median": null,
+        "rH_max": null,
+        "chidot_min": null,
+        "SdotV_min": null
+      },
+      "1e-12": {
+        "extra_viable": 0,
+        "still_dying": 6750,
+        "n_viol_A": 0,
+        "n_viol_B": 0,
+        "n_viol_Q8": 0,
+        "rH_min": null,
+        "rH_median": null,
+        "rH_max": null,
+        "chidot_min": null,
+        "SdotV_min": null
+      },
+      "1e-14": {
+        "extra_viable": 0,
+        "still_dying": 6750,
+        "n_viol_A": 0,
+        "n_viol_B": 0,
+        "n_viol_Q8": 0,
+        "rH_min": null,
+        "rH_median": null,
+        "rH_max": null,
+        "chidot_min": null,
+        "SdotV_min": null
+      },
+      "1e-16": {
+        "extra_viable": 0,
+        "still_dying": 6750,
+        "n_viol_A": 0,
+        "n_viol_B": 0,
+        "n_viol_Q8": 0,
+        "rH_min": null,
+        "rH_median": null,
+        "rH_max": null,
+        "chidot_min": null,
+        "SdotV_min": null
+      }
+    }
+  },
+  "part_B": {
+    "n_DVBLO_deaths": 986,
+    "n_close_to_boundary": 45,
+    "f0_close_hist": {
+      "min": -0.009863031383702703,
+      "median": 0.01572510219037948,
+      "max": 0.04899358972874879
+    }
+  },
+  "part_C": {
+    "n_target": 500,
+    "n_tried": 100000,
+    "n_viable": 0,
+    "n_viol_A": 0,
+    "n_viol_B": 0,
+    "n_viol_Q8": 0,
+    "rV_list": [],
+    "chidot_list": [],
+    "SdotV_list": [],
+    "rho_list": [],
+    "chidot_min": null,
+    "SdotV_min": null,
+    "rV_min": null,
+    "rho_max": null
+  }
+}

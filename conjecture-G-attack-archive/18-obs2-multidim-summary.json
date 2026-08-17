@@ -1,0 +1,734 @@
+{
+  "elapsed_s": 671.4463860988617,
+  "n_falsifiers": 173,
+  "n_safe": 132,
+  "per_variable_separation": {
+    "composto": {
+      "fals_n": 173,
+      "fals_min": 0.8866757388885619,
+      "fals_med": 0.9675510726697903,
+      "fals_max": 0.9793128893092814,
+      "safe_n": 132,
+      "safe_min": 0.7610867399413661,
+      "safe_q05": 0.8044373056788294,
+      "safe_med": 0.9424991826094048,
+      "safe_q95": 0.9930075685066883,
+      "safe_max": 0.9975380980889534,
+      "fals_above_safe_q95": false,
+      "fals_below_safe_q05": false,
+      "best_direction": "<=",
+      "threshold_1d": 0.8866757378885619,
+      "n_safe_pass_1d": 32,
+      "tpr_1d": 0.24242424242424243
+    },
+    "primitivity_gap": {
+      "fals_n": 173,
+      "fals_min": 0.01374253917561976,
+      "fals_med": 0.026316325183377856,
+      "fals_max": 0.04189201658780113,
+      "safe_n": 132,
+      "safe_min": 0.003394245204969754,
+      "safe_q05": 0.022193922512874935,
+      "safe_med": 0.24720420614412136,
+      "safe_q95": 0.6803890364347068,
+      "safe_max": 0.8846946282068396,
+      "fals_above_safe_q95": false,
+      "fals_below_safe_q05": false,
+      "best_direction": ">=",
+      "threshold_1d": 0.04189201758780113,
+      "n_safe_pass_1d": 118,
+      "tpr_1d": 0.8939393939393939
+    },
+    "S_V_exact": {
+      "fals_n": 173,
+      "fals_min": 8.826536525897096,
+      "fals_med": 30.823398470676487,
+      "fals_max": 48.356227125867186,
+      "safe_n": 132,
+      "safe_min": 4.261836512519124,
+      "safe_q05": 5.437863668953052,
+      "safe_med": 19.911315135557885,
+      "safe_q95": 161.53849970505215,
+      "safe_max": 413.0395419699919,
+      "fals_above_safe_q95": false,
+      "fals_below_safe_q05": false,
+      "best_direction": ">=",
+      "threshold_1d": 48.35622712686718,
+      "n_safe_pass_1d": 29,
+      "tpr_1d": 0.2196969696969697
+    },
+    "S_V_ratio": {
+      "fals_n": 173,
+      "fals_min": 1.0001844495821381,
+      "fals_med": 1.0001862319873174,
+      "fals_max": 1.0005046598212741,
+      "safe_n": 132,
+      "safe_min": 1.000000550568757,
+      "safe_q05": 1.000216214746772,
+      "safe_med": 1.0500794699452944,
+      "safe_q95": 1.807548037815353,
+      "safe_max": 2.292807511033818,
+      "fals_above_safe_q95": false,
+      "fals_below_safe_q05": false,
+      "best_direction": ">=",
+      "threshold_1d": 1.0005046608212742,
+      "n_safe_pass_1d": 123,
+      "tpr_1d": 0.9318181818181818
+    },
+    "align": {
+      "fals_n": 173,
+      "fals_min": 0.31304273946622724,
+      "fals_med": 0.48466134084127566,
+      "fals_max": 0.6930783587746195,
+      "safe_n": 132,
+      "safe_min": 0.46010516653519995,
+      "safe_q05": 0.628799051096124,
+      "safe_med": 0.9397689899962816,
+      "safe_q95": 0.9998712312170416,
+      "safe_max": 0.9999999812844003,
+      "fals_above_safe_q95": false,
+      "fals_below_safe_q05": false,
+      "best_direction": ">=",
+      "threshold_1d": 0.6930783597746195,
+      "n_safe_pass_1d": 123,
+      "tpr_1d": 0.9318181818181818
+    },
+    "max_share_eq": {
+      "fals_n": 173,
+      "fals_min": 0.6269242775796912,
+      "fals_med": 0.7420682142602052,
+      "fals_max": 0.8157045523945136,
+      "safe_n": 132,
+      "safe_min": 0.5015960076391507,
+      "safe_q05": 0.5075350440842492,
+      "safe_med": 0.6307592367564974,
+      "safe_q95": 0.8018500853671751,
+      "safe_max": 0.8421819675775218,
+      "fals_above_safe_q95": false,
+      "fals_below_safe_q05": false,
+      "best_direction": "<=",
+      "threshold_1d": 0.6269242765796912,
+      "n_safe_pass_1d": 65,
+      "tpr_1d": 0.49242424242424243
+    },
+    "max_share_bmin": {
+      "fals_n": 173,
+      "fals_min": 0.6292956316069421,
+      "fals_med": 0.7444336483312393,
+      "fals_max": 0.8207713078737329,
+      "safe_n": 132,
+      "safe_min": 0.5015092320233709,
+      "safe_q05": 0.5096295926239688,
+      "safe_med": 0.6354881545923383,
+      "safe_q95": 0.8193631666286494,
+      "safe_max": 0.8486934865961075,
+      "fals_above_safe_q95": false,
+      "fals_below_safe_q05": false,
+      "best_direction": "<=",
+      "threshold_1d": 0.6292956306069422,
+      "n_safe_pass_1d": 63,
+      "tpr_1d": 0.4772727272727273
+    },
+    "SV_align_max": {
+      "fals_n": 173,
+      "fals_min": 2.627731462521536,
+      "fals_med": 11.071617884627727,
+      "fals_max": 20.098743153152263,
+      "safe_n": 132,
+      "safe_min": 2.039184184649495,
+      "safe_q05": 3.334170224833485,
+      "safe_med": 10.444810059669777,
+      "safe_q95": 104.15395217386637,
+      "safe_max": 228.64121246472536,
+      "fals_above_safe_q95": false,
+      "fals_below_safe_q05": false,
+      "best_direction": ">=",
+      "threshold_1d": 20.098743154152263,
+      "n_safe_pass_1d": 35,
+      "tpr_1d": 0.26515151515151514
+    },
+    "pi_H": {
+      "fals_n": 173,
+      "fals_min": 0.031013581551066656,
+      "fals_med": 0.031013581551066656,
+      "fals_max": 0.031013581551066656,
+      "safe_n": 132,
+      "safe_min": 0.06458819533300518,
+      "safe_q05": 0.10958538981215529,
+      "safe_med": 0.5446403015888619,
+      "safe_q95": 0.8689908999037974,
+      "safe_max": 0.9434583695332027,
+      "fals_above_safe_q95": false,
+      "fals_below_safe_q05": true,
+      "best_direction": ">=",
+      "threshold_1d": 0.031013582551066655,
+      "n_safe_pass_1d": 132,
+      "tpr_1d": 1.0
+    },
+    "eps": {
+      "fals_n": 173,
+      "fals_min": 0.10343326508736819,
+      "fals_med": 0.10343326508736819,
+      "fals_max": 0.10343326508736819,
+      "safe_n": 132,
+      "safe_min": 0.004629244645579759,
+      "safe_q05": 0.011237438835750208,
+      "safe_med": 0.08094523788196181,
+      "safe_q95": 0.18648205477175447,
+      "safe_max": 0.19392110555604639,
+      "fals_above_safe_q95": false,
+      "fals_below_safe_q05": false,
+      "best_direction": "<=",
+      "threshold_1d": 0.10343326408736819,
+      "n_safe_pass_1d": 84,
+      "tpr_1d": 0.6363636363636364
+    },
+    "r_V": {
+      "fals_n": 173,
+      "fals_min": 0.008907774135595606,
+      "fals_med": 0.023658687686933112,
+      "fals_max": 0.1930858960386127,
+      "safe_n": 132,
+      "safe_min": 0.04355426005233719,
+      "safe_q05": 0.097965076005081,
+      "safe_med": 0.6189329279882284,
+      "safe_q95": 1.4588769457284034,
+      "safe_max": 2.1278231305548694,
+      "fals_above_safe_q95": false,
+      "fals_below_safe_q05": false,
+      "best_direction": ">=",
+      "threshold_1d": 0.1930858970386127,
+      "n_safe_pass_1d": 115,
+      "tpr_1d": 0.8712121212121212
+    },
+    "rho_VV": {
+      "fals_n": 173,
+      "fals_min": 0.7984082561281923,
+      "fals_med": 0.9452221346928413,
+      "fals_max": 0.9583796099651666,
+      "safe_n": 132,
+      "safe_min": 0.3091312302564336,
+      "safe_q05": 0.3708337793475588,
+      "safe_med": 0.5764214217319529,
+      "safe_q95": 0.8473818152230914,
+      "safe_max": 0.9298376952954476,
+      "fals_above_safe_q95": false,
+      "fals_below_safe_q05": false,
+      "best_direction": "<=",
+      "threshold_1d": 0.7984082551281924,
+      "n_safe_pass_1d": 114,
+      "tpr_1d": 0.8636363636363636
+    }
+  },
+  "clauses_1d_clean": [
+    [
+      "composto",
+      "<=",
+      0.8866757378885619,
+      0,
+      32
+    ],
+    [
+      "primitivity_gap",
+      ">=",
+      0.04189201758780113,
+      0,
+      118
+    ],
+    [
+      "S_V_exact",
+      ">=",
+      48.35622712686718,
+      0,
+      29
+    ],
+    [
+      "S_V_ratio",
+      ">=",
+      1.0005046608212742,
+      0,
+      123
+    ],
+    [
+      "align",
+      ">=",
+      0.6930783597746195,
+      0,
+      123
+    ],
+    [
+      "max_share_eq",
+      "<=",
+      0.6269242765796912,
+      0,
+      65
+    ],
+    [
+      "max_share_bmin",
+      "<=",
+      0.6292956306069422,
+      0,
+      63
+    ],
+    [
+      "SV_align_max",
+      ">=",
+      20.098743154152263,
+      0,
+      35
+    ],
+    [
+      "pi_H",
+      ">=",
+      0.031013582551066655,
+      0,
+      132
+    ],
+    [
+      "eps",
+      "<=",
+      0.10343326408736819,
+      0,
+      84
+    ],
+    [
+      "r_V",
+      ">=",
+      0.1930858970386127,
+      0,
+      115
+    ],
+    [
+      "rho_VV",
+      "<=",
+      0.7984082551281924,
+      0,
+      114
+    ]
+  ],
+  "clauses_2d_top": [
+    {
+      "vars": [
+        "align",
+        "pi_H"
+      ],
+      "directions": [
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.46724799657917127,
+        0.031013582551066655
+      ],
+      "fals_pass": 0,
+      "safe_pass": 131,
+      "tpr": 0.9924242424242424
+    },
+    {
+      "vars": [
+        "align",
+        "pi_H"
+      ],
+      "directions": [
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.48466134084127566,
+        0.031013582551066655
+      ],
+      "fals_pass": 0,
+      "safe_pass": 130,
+      "tpr": 0.9848484848484849
+    },
+    {
+      "vars": [
+        "align",
+        "pi_H"
+      ],
+      "directions": [
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.48314165544451493,
+        0.031013582551066655
+      ],
+      "fals_pass": 0,
+      "safe_pass": 130,
+      "tpr": 0.9848484848484849
+    },
+    {
+      "vars": [
+        "align",
+        "pi_H"
+      ],
+      "directions": [
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.4865337253112737,
+        0.031013582551066655
+      ],
+      "fals_pass": 0,
+      "safe_pass": 129,
+      "tpr": 0.9772727272727273
+    },
+    {
+      "vars": [
+        "align",
+        "pi_H"
+      ],
+      "directions": [
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.5284222614036074,
+        0.031013582551066655
+      ],
+      "fals_pass": 0,
+      "safe_pass": 128,
+      "tpr": 0.9696969696969697
+    },
+    {
+      "vars": [
+        "S_V_ratio",
+        "pi_H"
+      ],
+      "directions": [
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        1.0002458190480044,
+        0.031013582551066655
+      ],
+      "fals_pass": 0,
+      "safe_pass": 125,
+      "tpr": 0.946969696969697
+    },
+    {
+      "vars": [
+        "S_V_ratio",
+        "pi_H"
+      ],
+      "directions": [
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        1.0001882793553583,
+        0.031013582551066655
+      ],
+      "fals_pass": 0,
+      "safe_pass": 125,
+      "tpr": 0.946969696969697
+    },
+    {
+      "vars": [
+        "S_V_ratio",
+        "pi_H"
+      ],
+      "directions": [
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        1.0001862319873174,
+        0.031013582551066655
+      ],
+      "fals_pass": 0,
+      "safe_pass": 125,
+      "tpr": 0.946969696969697
+    },
+    {
+      "vars": [
+        "S_V_ratio",
+        "pi_H"
+      ],
+      "directions": [
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        1.0001859891983687,
+        0.031013582551066655
+      ],
+      "fals_pass": 0,
+      "safe_pass": 125,
+      "tpr": 0.946969696969697
+    },
+    {
+      "vars": [
+        "S_V_ratio",
+        "pi_H"
+      ],
+      "directions": [
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        1.0001855917340285,
+        0.031013582551066655
+      ],
+      "fals_pass": 0,
+      "safe_pass": 125,
+      "tpr": 0.946969696969697
+    }
+  ],
+  "clauses_3d_top": [
+    {
+      "vars": [
+        "align",
+        "pi_H",
+        "S_V_ratio"
+      ],
+      "directions": [
+        ">=",
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.46724799657917127,
+        0.031013582551066655,
+        1.0005046608212742
+      ],
+      "fals_pass": 0,
+      "safe_pass": 122,
+      "tpr": 0.9242424242424242
+    },
+    {
+      "vars": [
+        "align",
+        "pi_H",
+        "S_V_ratio"
+      ],
+      "directions": [
+        ">=",
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.46724799657917127,
+        0.031013582551066655,
+        1.0005046608212742
+      ],
+      "fals_pass": 0,
+      "safe_pass": 122,
+      "tpr": 0.9242424242424242
+    },
+    {
+      "vars": [
+        "align",
+        "pi_H",
+        "S_V_ratio"
+      ],
+      "directions": [
+        ">=",
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.46724799657917127,
+        0.031013582551066655,
+        1.0005046608212742
+      ],
+      "fals_pass": 0,
+      "safe_pass": 122,
+      "tpr": 0.9242424242424242
+    },
+    {
+      "vars": [
+        "align",
+        "pi_H",
+        "S_V_ratio"
+      ],
+      "directions": [
+        ">=",
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.48466134084127566,
+        0.031013582551066655,
+        1.0005046608212742
+      ],
+      "fals_pass": 0,
+      "safe_pass": 121,
+      "tpr": 0.9166666666666666
+    },
+    {
+      "vars": [
+        "align",
+        "pi_H",
+        "S_V_ratio"
+      ],
+      "directions": [
+        ">=",
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.48314165544451493,
+        0.031013582551066655,
+        1.0005046608212742
+      ],
+      "fals_pass": 0,
+      "safe_pass": 121,
+      "tpr": 0.9166666666666666
+    },
+    {
+      "vars": [
+        "align",
+        "pi_H",
+        "S_V_ratio"
+      ],
+      "directions": [
+        ">=",
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.48466134084127566,
+        0.031013582551066655,
+        1.0005046608212742
+      ],
+      "fals_pass": 0,
+      "safe_pass": 121,
+      "tpr": 0.9166666666666666
+    },
+    {
+      "vars": [
+        "align",
+        "pi_H",
+        "S_V_ratio"
+      ],
+      "directions": [
+        ">=",
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.48314165544451493,
+        0.031013582551066655,
+        1.0005046608212742
+      ],
+      "fals_pass": 0,
+      "safe_pass": 121,
+      "tpr": 0.9166666666666666
+    },
+    {
+      "vars": [
+        "align",
+        "pi_H",
+        "S_V_ratio"
+      ],
+      "directions": [
+        ">=",
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.48466134084127566,
+        0.031013582551066655,
+        1.0005046608212742
+      ],
+      "fals_pass": 0,
+      "safe_pass": 121,
+      "tpr": 0.9166666666666666
+    },
+    {
+      "vars": [
+        "align",
+        "pi_H",
+        "S_V_ratio"
+      ],
+      "directions": [
+        ">=",
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.48314165544451493,
+        0.031013582551066655,
+        1.0005046608212742
+      ],
+      "fals_pass": 0,
+      "safe_pass": 121,
+      "tpr": 0.9166666666666666
+    },
+    {
+      "vars": [
+        "align",
+        "pi_H",
+        "primitivity_gap"
+      ],
+      "directions": [
+        ">=",
+        ">=",
+        ">="
+      ],
+      "thresholds": [
+        0.46724799657917127,
+        0.031013582551066655,
+        0.04189201758780113
+      ],
+      "fals_pass": 0,
+      "safe_pass": 117,
+      "tpr": 0.8863636363636364
+    }
+  ],
+  "final_clause": [
+    [
+      "align",
+      ">=",
+      0.45
+    ],
+    [
+      "primitivity_gap",
+      ">=",
+      0.045
+    ]
+  ],
+  "fresh_validation": {
+    "n_fresh": 437,
+    "n_safe": 437,
+    "n_fals": 0,
+    "n_safe_pass": 435,
+    "n_fals_pass": 0,
+    "tpr": 0.9954233409610984,
+    "fpr": 0.0
+  },
+  "final_clause_AUTO": [
+    [
+      "align",
+      ">=",
+      0.46724799657917127
+    ],
+    [
+      "pi_H",
+      ">=",
+      0.031013582551066655
+    ]
+  ],
+  "final_clause_label": "CL_B",
+  "final_clause_rationale": "Auto-selected clause used pi_H trivially (walks fix pi_H=0.031 to counterex). CL_B (align >= 0.45 AND primitivity_gap >= 0.045) is the honest selection: two structural variables (basket alignment + spectral primitivity) genuinely separate falsifiers from K-safe. Threshold 0.045 rounds up calibration threshold 0.0419 for robustness.",
+  "fpr_clarification": "FPR has TWO distinct readings: (a) calibration set FPR = 0% (0/173 walks falsifiers pass) \u2014 by construction; (b) fresh set FPR = vacuous (0/0) \u2014 uniform sampling does NOT produce falsifiers in 930+ economies sampled, so FPR is unmeasurable from fresh sample. This is a property of the falsifier-set geometry, not a measurement defect.",
+  "fresh_validation_clauses_honest": {
+    "reference": "_obs2_revalidate.log + 18-obs2-fresh-honest-clauses.json",
+    "CL_B_TPR_fresh": 0.88,
+    "CL_B_FPR_fresh": "vacuous (0 falsifiers in 493 fresh K-safe economies)",
+    "CL_B_TPR_calibration": 0.894,
+    "CL_B_FPR_calibration": 0.0
+  },
+  "sanity_check_C2_base_excluded": {
+    "counterex_C2.0": {
+      "primitivity_gap": 0.0263,
+      "align": 0.4854,
+      "CL_B_passes": false,
+      "CL_B_excludes_counterex": true
+    }
+  }
+}

@@ -1,5 +1,34 @@
 r"""
 Adversarial search for counterexamples to Q8: \partial chi / \partial pi_H > 0.
+--- CORRECTED VERSION ---
+
+Fixes applied (2026-05-03, per spectral-results-report.md):
+
+1. **F1 convention (root cause of -2.31 artifact):** Removed extra (1+r_V) factor
+   from RHS of the V-price equation (line 130 of original). The paper's F1-AHV
+   reads p_V (I - (1+r_V) A_VV) = eps * p_H * tilde_A_HV + eta * tilde_l_V, but
+   the original had p_V (I - (1+r_V) A_VV) = (1+r_V) * (eps * p_H * tilde_A_HV
+   + eta * tilde_l_V). The extra factor gave ~3.3x larger RHS in the JSON's regime.
+
+2. **F4 normalization (e^T p_V = 1):** Replaced lambda_V-based target_norm with
+   target_norm = 1.0 per appendix F4-AHV. The original used
+   target_norm = lambda_V (a separate monopoly axiom), scaling all V prices by
+   lambda_V and introducing inconsistency with the published system.
+
+3. **r_V bracket saturation:** Original code returned saturated boundary values
+   when f(r_V) had no zero in [0, r_V_min*0.999]. Now returns None (failure),
+   matching the paper's system where r_V is determined endogenously.
+
+Verification: `python adversarial_search_corrected.py --verify` runs the
+corrected solver on the near_miss_C_2x2.json primitives and compares chi,
+dchi/dpi_H, r_V, r_H against the spectral-results-report values (chi ~ 0.001,
+dchi/dpi_H ~ +0.00026, r_V ~ 2.33, r_H ~ 1.78).
+
+Solver structure unchanged: bisection-based, Convention A (q_H exogenous).
+For Convention B (q_H endogenous via F5-F6), see adversarial_search_canonical.py.
+
+Original docstring below:
+---
 
 Estrategia: codificar primitivos (A_VV, A_HH, A_VH, tilde A_HV, tilde l_V, l_H,
 b_min, eta_compose, q_H, lambda_V, alpha_H, pi_H, eta_strength, eps_strength)
@@ -115,19 +144,22 @@ def solve_V_prices_given_pH(
         return None, None
     r_V_min = 1.0 / rho_VV - 1.0
 
-    p_V_baseline = lambda_V * (1.0 + r_V_min) * (p_V_pf @ A_VV)
-    target_norm = float(np.sum(p_V_baseline))
-    if not np.isfinite(target_norm) or target_norm <= 0:
-        return None, None
+    # FIX (F4): target_norm = 1.0 (e^T p_V = 1 per appendix F4-AHV),
+    # removing lambda_V markup that is a separate monopoly axiom.
+    target_norm = 1.0
 
     rhs_pert = eta * tilde_l_V + eps * (p_H @ tilde_A_HV)
 
     if eta == 0.0 and eps == 0.0:
-        return p_V_baseline, r_V_min
+        # At eps=eta=0: F1 reduces to Perron-Frobenius, p_V = PF eigenvector.
+        # F4: sum(p_V) = 1, so return PF vector directly (sum-normalized by perron_left).
+        return p_V_pf, r_V_min
 
     def p_V_of_r(r_V: float) -> np.ndarray | None:
         M = np.eye(n_V) - (1.0 + r_V) * A_VV
-        rhs = (1.0 + r_V) * rhs_pert
+        # FIX (F1): No (1+r_V) factor on RHS — appendix-consistent.
+        # Paper F1-AHV: p_V (I - (1+r_V)A_VV) = eps * p_H * tilde_A_HV + eta * tilde_l_V
+        rhs = rhs_pert
         try:
             p_V = np.linalg.solve(M.T, rhs)
         except np.linalg.LinAlgError:
@@ -142,15 +174,17 @@ def solve_V_prices_given_pH(
             return np.nan
         return float(np.sum(p_V)) - target_norm
 
-    lo, hi = 0.0, r_V_min * 0.999
+    # FIX (r_V bracket): Use proper bracket. With corrected F1, f(r_V) -> +inf
+    # as r_V -> r_V_min (p_V blows up near singularity). If f(0) < 0, there is a
+    # unique root in (0, r_V_min). Treat outside-bracket cases as failures (was
+    # returning saturated boundary values).
+    lo, hi = 0.0, r_V_min * 0.9999
     f_lo = f(lo)
     f_hi = f(hi)
     if np.isnan(f_lo) or np.isnan(f_hi):
         return None, None
-    if f_hi < 0:
-        return p_V_of_r(hi), hi
-    if f_lo > 0:
-        return p_V_of_r(lo), lo
+    if f_lo > 0 or f_hi < 0:
+        return None, None
     for _ in range(80):
         mid = 0.5 * (lo + hi)
         f_mid = f(mid)
@@ -956,18 +990,151 @@ def run_uniform_baseline(scenario: str, n_V: int, n_H: int,
 
 
 # ============================================================================
+# VERIFICATION: corrected solver on near_miss_C_2x2.json
+# ============================================================================
+
+def verify_corrected_solver(json_path: str | None = None) -> dict:
+    """
+    Run corrected solver on near_miss_C_2x2.json primitives.
+    Compare against expected values from spectral-results-report.md.
+    """
+    if json_path is None:
+        json_path = str(HERE / "near_miss_C_2x2.json")
+    with open(json_path) as f:
+        data = json.load(f)
+
+    A_VV = np.array(data['A_VV'])
+    A_HH = np.array(data['A_HH'])
+    A_VH = np.array(data['A_VH'])
+    tilde_A_HV = np.array(data['tilde_A_HV'])
+    tilde_l_V = np.array(data['tilde_l_V'])
+    l_H = np.array(data['l_H'])
+    b_min = np.array(data['b_min'])
+    eta_compose = np.array(data['eta_compose'])
+    q_H = np.array(data['q_H'])
+    q_V = np.array(data['q_V'])
+    lambda_V = data['lambda_V']
+    alpha_H = data['alpha_H']
+    eps = data['eps']
+    eta = data.get('eta', 0.0)
+
+    econ = Economy(
+        A_VV=A_VV, A_HH=A_HH, A_VH=A_VH, tilde_A_HV=tilde_A_HV,
+        tilde_l_V=tilde_l_V, l_H=l_H, b_min=b_min, eta_compose=eta_compose,
+        alpha_H=alpha_H, q_H=q_H, q_V=q_V, lambda_V=lambda_V,
+    )
+
+    print(f"\n{'='*70}")
+    print("CORRECTED SOLVER VERIFICATION on near_miss_C_2x2.json")
+    print(f"{'='*70}")
+    print(f"Primitives: n_V={A_VV.shape[0]}, n_H={A_HH.shape[0]}")
+    print(f"  rho_VV = {float(np.max(np.abs(np.linalg.eigvals(A_VV))).real):.4f}")
+    print(f"  rho_HH = {float(np.max(np.abs(np.linalg.eigvals(A_HH))).real):.4f}")
+    print(f"  eps = {eps:.4f}, eta = {eta:.4f}, lambda_V = {lambda_V:.4f}")
+    print(f"  alpha_H = {alpha_H:.6f}")
+
+    results = {}
+    for pi_H_test in [0.50, 0.90, 0.97, 0.99]:
+        sol = solve_full(econ, eta=eta, eps=eps, pi_H=pi_H_test)
+        if sol is None:
+            results[pi_H_test] = {"chi": None, "r_V": None, "r_H": None}
+            print(f"\n  pi_H={pi_H_test:.2f}: SOLVER FAILED")
+            continue
+
+        # Compute dchi/dpi_H via centered FD at various h
+        chi = sol['chi']
+        r_V = sol['r_V']
+        r_H = sol['r_H']
+        Sigma_V = sol['Sigma_V']
+        Sigma_H = sol['Sigma_H']
+
+        dchi_results = {}
+        for h in [1e-3, 1e-4, 1e-5]:
+            dchi, _, _ = compute_dchi_dpi(econ, eta=eta, eps=eps, pi_H=pi_H_test, h=h)
+            if dchi is not None and np.isfinite(dchi):
+                dchi_results[h] = float(dchi)
+
+        results[pi_H_test] = {
+            "chi": float(chi), "r_V": float(r_V), "r_H": float(r_H),
+            "Sigma_V": float(Sigma_V), "Sigma_H": float(Sigma_H),
+            "dchi_by_h": dchi_results,
+        }
+        print(f"\n  pi_H={pi_H_test:.2f}:")
+        print(f"    chi = {chi:.6f}  (expected ~0.001 at pi_H=0.99)")
+        print(f"    r_V = {r_V:.4f}  (expected ~2.33)")
+        print(f"    r_H = {r_H:.4f}  (expected ~1.78)")
+        print(f"    Sigma_V = {Sigma_V:.4f}  (expected ~0.003)")
+        print(f"    Sigma_H = {Sigma_H:.4f}  (expected ~2.87)")
+        if dchi_results:
+            for h_val, d_val in dchi_results.items():
+                print(f"    dchi/dpi_H (h={h_val:.0e}) = {d_val:+.6f}")
+        else:
+            print(f"    dchi/dpi_H: ALL FAILED")
+
+    print(f"\n{'='*70}")
+    print("COMPARISON WITH JSON SAVED VALUES (ORIGINAL BUGGY SOLVER)")
+    print(f"{'='*70}")
+    for entry in data.get('pi_H_sweep', []):
+        pi = entry['pi_H']
+        json_chi = entry.get('chi')
+        if json_chi is not None:
+            cor_chi = results.get(pi, {}).get('chi', None)
+            match = "MATCH" if (cor_chi is not None and abs(cor_chi - json_chi) < 0.01) else "DIFFERS"
+            print(f"  pi_H={pi:.2f}: JSON chi={json_chi:.4f}  Corrected chi={cor_chi}  [{match}]")
+
+    # Sweep pi_H from 0.01 to 0.99 to check Q8 sign
+    print(f"\n{'='*70}")
+    print("Q8 SIGN SWEEP (corrected solver)")
+    print(f"{'='*70}")
+    chi_vals_at = {}
+    for pi in np.linspace(0.05, 0.95, 19):
+        sol = solve_full(econ, eta=eta, eps=eps, pi_H=float(pi))
+        if sol is not None:
+            chi_vals_at[float(pi)] = float(sol['chi'])
+    if chi_vals_at:
+        chi_list = list(chi_vals_at.values())
+        print(f"  chi range: [{min(chi_list):.6f}, {max(chi_list):.6f}]")
+        print(f"  max dchi/dpi (approx): {(chi_list[-1] - chi_list[0]):+.6f}")
+
+    print(f"\n{'='*70}")
+    print("VERDICT:")
+    at_099 = results.get(0.99, {})
+    if at_099.get('chi') is not None and at_099['chi'] < 0.01:
+        print("  Counterexample does NOT reproduce under corrected solver.")
+        print(f"  chi = {at_099['chi']:.6f} << 0.205 (JSON original)")
+        dchi_099 = at_099.get('dchi_by_h', {})
+        all_pos = all(v > 0 for v in dchi_099.values()) if dchi_099 else False
+        if all_pos:
+            print(f"  dchi/dpi_H > 0 at all h — Q8 NOT violated.")
+        else:
+            print(f"  dchi/dpi_H sign: {dchi_099}")
+    else:
+        print("  Could not determine verdict (solver failed at pi_H=0.99).")
+
+    return results
+
+
+def verify_cli(json_path: str | None = None):
+    """Entry point for --verify CLI mode."""
+    verify_corrected_solver(json_path)
+
+
+# ============================================================================
 # CLI MAIN
 # ============================================================================
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mode", default="full",
-                        choices=["smoke", "quick", "full", "uniform_only"])
+    parser.add_argument("--mode", default="verify",
+                        choices=["smoke", "quick", "full", "uniform_only", "verify"])
     parser.add_argument("--out_dir", default=str(HERE))
     args = parser.parse_args()
 
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
+
+    if args.mode == "verify":
+        return verify_cli()
 
     if args.mode == "smoke":
         # 1 cenario, 1 dim, 1 strategy x 1 restart, evals reduzidos

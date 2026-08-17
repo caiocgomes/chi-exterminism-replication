@@ -1,0 +1,131 @@
+{
+  "calibration_date": "2026-04-30",
+  "scope": "United States + global frontier-AI ecosystem, V-extended (paper-strict)",
+  "definition_V": [
+    "V1 = NVIDIA datacenter (compute design + AI silicon)",
+    "V2 = TSMC AI-accelerator slice (foundry, leading-edge)",
+    "V3 = ASML EUV+High-NA fraction tied to leading-edge AI",
+    "V4 = Frontier labs (OpenAI + Anthropic + xAI)"
+  ],
+  "primitives": {
+    "V_revenues_USD_billions": {
+      "V1_NVIDIA_datacenter": 193.7,
+      "V2_TSMC_AI_accelerator": 18.0,
+      "V3_ASML_EUV_AI": 9.7,
+      "V4_frontier_labs": 25.0,
+      "V_total": 246.39999999999998
+    },
+    "flow_VV_USD_billions": [
+      [
+        2.0,
+        0.0,
+        0.0,
+        15.0
+      ],
+      [
+        14.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "A_VV_coefficients": [
+      [
+        0.010325245224574084,
+        0.0,
+        0.0,
+        0.6
+      ],
+      [
+        0.07227671657201859,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.2777777777777778,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "rho_A_VV": 0.010325245224574084,
+    "r_V_block": 0.2906382978723404,
+    "composite_(1+rV)\u00b7rho_A_VV": 0.013326156921758807,
+    "S_V_spectral_bound": 1.0135061418879654,
+    "S_V_operator_norm_exact": 1.4853821775639595,
+    "rho_A_HH": 0.55,
+    "pi_H": 0.03,
+    "pi_V": 0.02,
+    "max_h_b_H": 0.334,
+    "chi_0_marxstrict": 0.015,
+    "chi_0_paper_proxy": 0.55,
+    "epsilon": 0.126,
+    "alignment_b_H_A_VH": 0.5
+  },
+  "K_composite_dagger_check": {
+    "composite_clause_(<=0.85)": true,
+    "max_share_clause_(<=0.85)": true,
+    "chi_floor_clause_(>=0.40_paper_proxy)": true,
+    "all_three_satisfied": true
+  },
+  "G_refined_new": {
+    "C1": 0.5,
+    "C2": 1.0,
+    "term1_(1-max)\u00b7chi_0": 0.3663,
+    "term2_C1\u00b7align\u00b7piH\u00b7max": 0.002505,
+    "term3_spectral_bound": 0.02132619623760657,
+    "term3_exact": 0.03125541178030084,
+    "G_refined_new_spectral_bound": 0.34246880376239347,
+    "G_refined_new_operator_norm_exact": 0.3325395882196992,
+    "sign": "positive"
+  },
+  "distance_to_Canal_B": {
+    "d_spectral_margin_to_0.85": 0.8366738430782412,
+    "d_basket_margin_to_0.85": 0.516,
+    "d_orthogonality_1_minus_align": 0.5,
+    "near_Canal_B_any_margin_lt_0.20": false
+  },
+  "forward_projection_2027": {
+    "rho_A_VV_2027_assumption": 0.0125,
+    "composite_2027_assumption": 0.0165,
+    "still_in_K_dagger_2027": true
+  },
+  "V_extended_mega_robustness": {
+    "description": "Hyperscalers (Microsoft Azure AI, Google Cloud AI, AWS AI) added as V5",
+    "V5_hyperscaler_AI_revenue_USD_billions": 200.0,
+    "rho_A_VV_mega": 0.05,
+    "composite_mega": 0.06,
+    "in_K_dagger_mega": true,
+    "note": "Even with hyperscalers in V, A_VV remains chain-structured (NVIDIA\u2192hyperscalers\u2192labs is acyclic). Reverse flow V5\u2192V1 is ~0. Spectral radius dominated by max diagonal/sub-diagonal, not by cycle."
+  },
+  "sources": {
+    "NVIDIA_FY26": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026 (2026-02-25)",
+    "TSMC_Q4_2025": "TSMC Q4 2025 earnings call (2026-01-15); HPC 58% of FY25, AI accelerator high-teens %",
+    "ASML_FY2025": "https://www.asml.com/en/news/press-releases/2026/q4-2025-financial-results (2026-01-28)",
+    "OpenAI_Anthropic_ARR": "saastr.com 2026-04-07; The Information 2026-03-05; OpenAI 2025 actual $13B / ARR $25B; Anthropic 2025 actual $5B / ARR $30B Apr 2026",
+    "Hyperscaler_capex": "introl.com 2026-01-07; futurumgroup.com 2026-02-12; Big5 capex 2025=$443B, 2026 proj $602-690B, ~75% AI",
+    "API_pricing": "intuitionlabs.ai 2025-12-03; tldl.io 2026-02-24; Apr 2026 prices",
+    "BLS_consumer_expenditure": "https://www.bls.gov/news.release/pdf/cesan.pdf (CES 2024)",
+    "EU_AI_Act_2026": "whitecase.com 2025-04-14; Aug 2026 high-risk obligations active",
+    "paper_chi_appendix": "appendix-empirical-chi-en.tex (V-paper-strict trajectory 2015-2024)"
+  }
+}

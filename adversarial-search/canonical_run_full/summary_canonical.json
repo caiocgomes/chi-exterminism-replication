@@ -1,0 +1,48 @@
+{
+  "scenarios": [
+    "C",
+    "D"
+  ],
+  "dims": [
+    [
+      2,
+      2
+    ]
+  ],
+  "strategies": [
+    "random",
+    "concentrated_basket",
+    "low_chi0",
+    "high_chi0",
+    "near_imprimitive"
+  ],
+  "restarts": 2,
+  "max_evals": 1000,
+  "counterexample_found_anywhere": false,
+  "by_run": [
+    {
+      "scenario": "C",
+      "n_V": 2,
+      "n_H": 2,
+      "global_best_obj": 2.1254935122930543e-05,
+      "counterexample_found": false,
+      "global_best_meta": {
+        "strategy": "near_imprimitive",
+        "restart": 0,
+        "seed": 709092836
+      }
+    },
+    {
+      "scenario": "D",
+      "n_V": 2,
+      "n_H": 2,
+      "global_best_obj": 2.379206748216907e-05,
+      "counterexample_found": false,
+      "global_best_meta": {
+        "strategy": "high_chi0",
+        "restart": 0,
+        "seed": 94688297
+      }
+    }
+  ]
+}

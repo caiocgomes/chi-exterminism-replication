@@ -1,0 +1,76 @@
+{
+  "target": 200,
+  "summary": {
+    "accepted": 200,
+    "finite_for_gap": 194,
+    "P1_matmat_cos": {
+      "median": 0.9455128991960835,
+      "q05": 0.6375713178692335,
+      "q95": 0.999486874659555,
+      "n": 200
+    },
+    "P1_directional_pH_cos": {
+      "median": 0.8699828943648269,
+      "q05": 0.5340210376708998,
+      "q95": 0.9891471713331806,
+      "n": 200
+    },
+    "P2_matvec_cos": {
+      "median": 0.9743983829693021,
+      "q05": 0.7425647439665112,
+      "q95": 0.9997738156225336,
+      "n": 200
+    },
+    "P1_tight_pct_above_0p9": 64.5,
+    "P2_tight_pct_above_0p9": 80.5,
+    "C_theo_orig": {
+      "median": 24.035061875640103,
+      "q05": 8.842330004703893,
+      "q95": 186.83160469847454,
+      "n": 194
+    },
+    "C_theo_refined_consv": {
+      "median": 23.429111352261742,
+      "q05": 8.735855013658501,
+      "q95": 186.83160469847454,
+      "n": 194
+    },
+    "C_theo_refined_observed": {
+      "median": 22.378379020864358,
+      "q05": 8.294578759550317,
+      "q95": 130.52523616953619,
+      "n": 194
+    },
+    "C_emp": {
+      "median": 0.42245125297552155,
+      "q05": 0.06514812261259324,
+      "q95": 1.7229929743386598,
+      "n": 200
+    },
+    "gap_orig_median": 70.37639245940704,
+    "gap_consv_median": 68.3422139885218,
+    "gap_observed_median": 64.7133631744044,
+    "gap_orig_q95": 523.9701443062465,
+    "gap_consv_q95": 512.3122132590079,
+    "gap_observed_q95": 486.53222809337876,
+    "reduction_factor_consv_median": 1.0038812731152296,
+    "reduction_factor_observed_median": 1.0547298843694075,
+    "reduction_factor_consv_q95": 1.0908660846229734,
+    "reduction_factor_observed_q95": 1.5442726434585508,
+    "C_theo_orig_eps_dominates_pct": 91.0
+  },
+  "counterex": {
+    "C_target": 2.0,
+    "ratio_P1_matmat": 0.7611374204197181,
+    "ratio_P1_directional_pH": 0.724767196505223,
+    "ratio_P2_matvec": 0.9126190808348369,
+    "C_theo_orig": 1306.8882333086224,
+    "C_theo_refined_consv": 1306.8882333086224,
+    "C_theo_refined_observed": 994.7215386774072,
+    "P1_tight_applied": false,
+    "P2_tight_applied": true,
+    "gap_orig": 653.4441166543112,
+    "gap_consv": 653.4441166543112,
+    "gap_observed": 497.3607693387036
+  }
+}

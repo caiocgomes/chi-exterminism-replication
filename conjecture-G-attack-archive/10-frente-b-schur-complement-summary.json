@@ -1,0 +1,21 @@
+{
+  "accepted": 30,
+  "skipped_solver": 0,
+  "skipped_hess": 0,
+  "G2_positive_pct": 100.0,
+  "K_b_norm_max": 0.8702885015644262,
+  "K_b_norm_mean": 0.43021309045524797,
+  "K_b_norm_q95": 0.8114911283756355,
+  "K_b_lt_1_pct": 100.0,
+  "C_theo_median": 22.03751014583508,
+  "C_theo_q05": 10.442944093802248,
+  "C_theo_q95": 111.88852679139944,
+  "C_emp_basket_median": 0.2602574274612323,
+  "C_emp_basket_q05": 0.034224648977369355,
+  "C_emp_basket_q95": 0.7800321892762575,
+  "sraffa_HH_max": 3.952435519913531,
+  "sraffa_HH_median": 1.9866361841133395,
+  "sraffa_HH_q95": 3.1085155823044954,
+  "residual_relative_median": 0.008982601591604621,
+  "residual_relative_q95": 0.05414617608341331
+}

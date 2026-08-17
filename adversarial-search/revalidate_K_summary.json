@@ -1,0 +1,131 @@
+{
+  "solver": "adversarial_search.py (F1/F4/r_V bracket corrected)",
+  "scenario": "C",
+  "uniform": {
+    "n_total": 500,
+    "n_K": 122,
+    "n_out": 378,
+    "K_dchi_min": 0.0046127410557872395,
+    "K_dchi_max": 0.28892458624918405,
+    "K_dchi_median": 0.11685581687279067,
+    "K_dchi_mean": 0.1202661979718525,
+    "K_dchi_std": 0.060551915699283206,
+    "K_violations": 0,
+    "K_margin": 0.0046127410557872395,
+    "out_K_dchi_min": 0.0031145439097907124,
+    "out_K_dchi_median": 0.08835830004945422,
+    "out_K_violations": 0,
+    "n_violations_total": 0
+  },
+  "cma": {
+    "global_best_obj": -4.501220438914155e-05,
+    "in_K": false,
+    "max_share": 0.9901792009336238,
+    "chi0": 0.009960524186063547,
+    "reverify": {
+      "verified": true,
+      "dchi_by_h": {
+        "0.001": -4.5010334241007977e-05,
+        "0.0001": -4.5012309053682475e-05,
+        "1e-05": -4.501592449496216e-05,
+        "1e-06": -4.4979609446771374e-05
+      },
+      "sign_consistent": true,
+      "margin_ok": true,
+      "viability_ok": true,
+      "viability_info": {
+        "n_converged": 5,
+        "chi_at_grid": [
+          0.009984158961984778,
+          0.009977341823509803,
+          0.009966028415435021,
+          0.009954776586445233,
+          0.00994805549178872
+        ]
+      },
+      "min_abs_dchi": 4.4979609446771374e-05,
+      "sample_dchi": -4.5010334241007977e-05,
+      "all_negative": true,
+      "r_V": 1.5234416682107794,
+      "r_H": 0.33628305064177466,
+      "Sigma_V": 0.008043834284144808,
+      "Sigma_H": 0.7995275478623074,
+      "chi0": 0.009960524186437884,
+      "pi_H": 0.622123885628879,
+      "eta": 0.0,
+      "eps": 0.19307459206889727
+    },
+    "runs": [
+      {
+        "strategy": "random",
+        "restart": 0,
+        "seed": 2892976121,
+        "best_obj": -4.501220438914155e-05,
+        "n_evals": 1512,
+        "elapsed_s": 73.98525810241699
+      },
+      {
+        "strategy": "random",
+        "restart": 1,
+        "seed": 3743293127,
+        "best_obj": 4.439243785720956e-05,
+        "n_evals": 1512,
+        "elapsed_s": 68.18574523925781
+      },
+      {
+        "strategy": "concentrated_basket",
+        "restart": 0,
+        "seed": 4164417931,
+        "best_obj": 1.310772208221872e-05,
+        "n_evals": 1512,
+        "elapsed_s": 65.37680101394653
+      },
+      {
+        "strategy": "concentrated_basket",
+        "restart": 1,
+        "seed": 1715388923,
+        "best_obj": 5.674145477693043e-05,
+        "n_evals": 1512,
+        "elapsed_s": 66.19823598861694
+      },
+      {
+        "strategy": "low_chi0",
+        "restart": 0,
+        "seed": 2740723961,
+        "best_obj": 1000000.0,
+        "n_evals": 14,
+        "elapsed_s": 0.28875088691711426
+      },
+      {
+        "strategy": "low_chi0",
+        "restart": 1,
+        "seed": 2585118036,
+        "best_obj": 1.3348057706884242e-05,
+        "n_evals": 1512,
+        "elapsed_s": 61.186227798461914
+      },
+      {
+        "strategy": "high_chi0",
+        "restart": 0,
+        "seed": 391825218,
+        "best_obj": 1000000.0,
+        "n_evals": 14,
+        "elapsed_s": 0.9656481742858887
+      },
+      {
+        "strategy": "high_chi0",
+        "restart": 1,
+        "seed": 1651934755,
+        "best_obj": 1000000.0,
+        "n_evals": 14,
+        "elapsed_s": 0.9056949615478516
+      }
+    ]
+  },
+  "violation_surface": {
+    "n_total": 200,
+    "n_viol": 0,
+    "note": "no violations"
+  },
+  "elapsed_sec": 541.9091420173645
+}

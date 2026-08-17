@@ -1,0 +1,92 @@
+{
+  "counterex": {
+    "scenario": "counterex_C2.0",
+    "rho_HH": 0.5885140581952734,
+    "rho_VV": 0.9452221346928413,
+    "r_V": 0.023542270590817524,
+    "r_H": 0.4123620944431692,
+    "(1+rV)*rho_VV": 0.9674748099562104,
+    "(1+rH)*rho_HH": 0.8311949478419255,
+    "S_V": 30.751125098774423,
+    "S_V_spectral": 30.74540067724956,
+    "S_V_nonnormality_ratio": 1.000186187897987,
+    "S_H": 5.924125295414483,
+    "norm_AHV": 0.3233693357747767,
+    "norm_AVH": 1.0380269957242012,
+    "norm_eta": 1.414889682081484,
+    "norm_grad_b_chi": 1.038119139341273,
+    "alpha_H": 0.04658221728112044,
+    "L_H": 0.4081878172451841,
+    "chi_0": 0.4314040734041825,
+    "max_h": 0.7415339675309115,
+    "align": 0.4854186232711408,
+    "rho_Kb": 0.013051566255505843,
+    "1_over_1_minus_rho_Kb": 1.0132241622857519,
+    "C_1_theo": 73.36763440805902,
+    "C_2_theo": 146.93344229936216,
+    "structural_denom": 0.11150329924378248,
+    "G_refined_at_theo": -168.94291790762546,
+    "G_refined_at_heur_C1=0.5_C2=1.0": -1.0390553437827885,
+    "G_2_min_over_entries": -0.024836181108933705,
+    "implication_at_theo_holds": true,
+    "implication_at_heur_holds": true
+  },
+  "counterex_G_2_entries": [
+    {
+      "k": 0,
+      "j": 0,
+      "G2_full": 0.02918553135278223
+    },
+    {
+      "k": 0,
+      "j": 1,
+      "G2_full": -0.01596264230796507
+    },
+    {
+      "k": 1,
+      "j": 0,
+      "G2_full": 0.5578191355271045
+    },
+    {
+      "k": 1,
+      "j": 1,
+      "G2_full": -0.024836181108933705
+    }
+  ],
+  "sweep_summary": {
+    "accepted": 194,
+    "skipped_solver": 0,
+    "skipped_grad": 6,
+    "C_1_theo_median": 11.385245553235308,
+    "C_1_theo_q05": 3.642903040449863,
+    "C_1_theo_q95": 58.00028579495681,
+    "C_2_theo_median": 48.50030389954415,
+    "C_2_theo_q05": 11.241788030923725,
+    "C_2_theo_q95": 267.4803786107672,
+    "C_1_emp_median": 0.2933476399578995,
+    "C_2_emp_median": 0.0405386589859733,
+    "C_1_ratio_theo_emp_median": 46.44103853282374,
+    "C_2_ratio_theo_emp_median": 1299.377643716789,
+    "C_1_ratio_theo_emp_q95": 719.5714351676087,
+    "C_2_ratio_theo_emp_q95": 26616.674762252514,
+    "S_V_nonnormality_ratio_median": 1.069202746631528,
+    "S_V_nonnormality_ratio_q95": 1.5950194339434363,
+    "FP_theo_total": 0,
+    "FN_theo_total": 194,
+    "FP_heur_total": 0,
+    "FN_heur_total": 192,
+    "FP_theo_pct": 0.0,
+    "FN_theo_pct": 100.0,
+    "FP_heur_pct": 0.0,
+    "FN_heur_pct": 98.96907216494846,
+    "G_2_min_positive_pct": 100.0
+  },
+  "metadata": {
+    "target_economies": 200,
+    "c1_inf_used": 0.126,
+    "n_V": 2,
+    "n_H": 2,
+    "form_evaluated": "G_refined^{(2),new}(theta; C_1, C_2) := (1-max_h) chi_0 - C_1 * align * pi_H * max_h / (1-rho(K_b)) - C_2 * eps * S_V * align * max_h",
+    "verdict": "LEMMA conditional: C_1^theo and C_2^theo are operator-norm upper bounds for the (C_1, C_2) that close the implication. Empirical comparison decides whether bound is informative or vacuous. Heuristic (C_1=0.5, C_2=1.0) is for comparison."
+  }
+}

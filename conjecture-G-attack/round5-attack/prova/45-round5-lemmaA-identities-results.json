@@ -1,0 +1,16 @@
+{
+  "n_viable": 1142,
+  "n_v1": 800,
+  "n_v2": 342,
+  "n_attempts": 2905,
+  "worst_relerr": {
+    "rel_general": 4.3260288293840874e-15,
+    "rel_nV1_defl": 2.6387366212770413e-15,
+    "rel_nV1_total": 1.729270910295342e-15
+  },
+  "lemmaA_violations_nV1": 0,
+  "D2_negative": 0,
+  "fd_spotcheck_worst": 1.7649256915940057e-08,
+  "n_fd": 342,
+  "lemmaA_all_positive": true
+}

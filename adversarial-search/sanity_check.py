@@ -1,6 +1,9 @@
 """Sanity check: load primitives from JSON, build Economy, compute dchi/dpi_H.
 
-Esperado: dchi/dpi_H ~ -2.31 em pi_H = 0.9799.
+Esperado sob solver corrigido (F1/F4/bracket conforme apêndice):
+dchi/dpi_H ~ +2.6e-4, chi_0 ~ 9.3e-4 em pi_H = 0.9799.
+O valor histórico -2.31 era artefato da convenção F1 inconsistente
+(fator (1+r_V) extra no RHS); ver paper-en-part2.tex sec:solver-correction.
 """
 import json
 import sys

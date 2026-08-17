@@ -1,0 +1,5 @@
+usage: adversarial_search_canonical.py [-h] [--mode {smoke,quick,full}]
+                                       [--out_dir OUT_DIR]
+                                       [--max_evals MAX_EVALS]
+                                       [--restarts RESTARTS]
+adversarial_search_canonical.py: error: unrecognized arguments: --scenarios C --n_V 2 --n_H 2 --strategies random,concentrated_basket,low_chi0,high_chi0,near_imprimitive

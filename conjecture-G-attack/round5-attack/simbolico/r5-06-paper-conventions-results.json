@@ -1,0 +1,92 @@
+{
+ "D_checks": [
+  [
+   "D1",
+   "OK",
+   2,
+   0,
+   "D1 = F1 . R_V  (de F1)"
+  ],
+  [
+   "D2",
+   "OK",
+   2,
+   0,
+   "D2 = F2 + (1+rH) D1 A_VH  (F1+F2)"
+  ],
+  [
+   "D3",
+   "OK",
+   2,
+   0,
+   "D3 = F5 + eps AHV W_V F6  (F5+F6)"
+  ],
+  [
+   "D4",
+   "OK",
+   4,
+   0,
+   "W = eps rV AHV R A_VV W_V A_VH  (identidade de resolventes)"
+  ],
+  [
+   "D5",
+   "OK",
+   1,
+   0,
+   "D5 = D1 . A_VH q_H  (de D1)"
+  ],
+  [
+   "D6",
+   "OK",
+   1,
+   0,
+   "D6 = D1 A_VH q_H - eps pH AHV W_V F6  (D1+F6+D4)"
+  ],
+  [
+   "D7",
+   "OK",
+   1,
+   0,
+   "(1+rH) D7 = F2 q_H  (dual WA, so F2)"
+  ]
+ ],
+ "fingerprints": [
+  [
+   "wF1_D1",
+   "OK",
+   2,
+   0,
+   "wrong_F1: D1 residual = rV eps pH AHV R_V"
+  ],
+  [
+   "wF1_D2",
+   "OK",
+   2,
+   0,
+   "wrong_F1: D2 residual = (1+rH) rV eps pH AHV R_V A_VH"
+  ],
+  [
+   "wF2_D7",
+   "OK",
+   1,
+   0,
+   "wrong_F2: D7 residual = F2' q_H + rH[pH A_HH q_H - pH q_H/(1+r_H)]"
+  ],
+  [
+   "wF5_D3",
+   "OK",
+   2,
+   0,
+   "wrong_F5: D3 residual = (1-LH) b_H"
+  ],
+  [
+   "wF5_D6",
+   "OK",
+   1,
+   0,
+   "wrong_qH: D6 residual = D1 A_VH q_H - eps pH AHV W_V F6 (so F1+F6; sobrevive a q_H errado)"
+  ]
+ ],
+ "GATE_PASS": true,
+ "runtime_s": 29.4
+}

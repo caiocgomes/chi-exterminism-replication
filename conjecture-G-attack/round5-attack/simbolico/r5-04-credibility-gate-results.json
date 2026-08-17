@@ -1,0 +1,104 @@
+{
+ "test_B_symbolic": [
+  [
+   "Id1_C_over_D",
+   "OK",
+   0
+  ],
+  [
+   "Id2_delta_sigma0",
+   "OK",
+   0
+  ],
+  [
+   "closed_form",
+   "OK",
+   0
+  ],
+  [
+   "wrong_qH_residual_formula",
+   "OK",
+   0
+  ]
+ ],
+ "test_A": {
+  "pi_H": 0.9798912396468593,
+  "eps": 0.19997913435820255,
+  "A1_orig_dchi": -2.308110113145301,
+  "A1_orig_chi": 0.22843121456661986,
+  "A1_orig_rV": 2.327885669238528,
+  "A1_orig_rH": 1.5027145073860793,
+  "A1_reproduces_best_obj": true,
+  "A2_corrected_dchi": 0.0002557876117078445,
+  "A2_positive": true,
+  "A3_canonical_solved": true,
+  "A3_canonical_dchi": 0.0007054023605230879,
+  "A3_positive": true,
+  "A3_dict_resid_max": 3.3306690738754696e-16,
+  "A3_dict_all_leq_1e-9": true,
+  "A4_wrongF1_solved": true,
+  "A4_wrongF1_fails_D1D2D5D6": true,
+  "A4_wrongF1_resid": {
+   "D1": 0.6644071760258203,
+   "D2": 0.06785798415420219,
+   "D3": 0.0,
+   "D4": 1.0408340855860843e-17,
+   "D5": 0.05959023213654108,
+   "D6": 0.059590232136541084,
+   "D7": 5.551115123125783e-16
+  },
+  "A4_wrongQH_solved": true,
+  "A4_wrongQH_fails_D3_only": true,
+  "A4_wrongQH_resid": {
+   "D1": 6.938893903907228e-18,
+   "D2": 2.220446049250313e-16,
+   "D3": 0.5903945593814972,
+   "D4": 3.2959746043559335e-17,
+   "D5": 1.734723475976807e-18,
+   "D6": 2.168404344971009e-19,
+   "D7": 2.7755575615628914e-17
+  },
+  "A4_wrongQH_D3_formula": 0.5676464198020906,
+  "A4_orig_solver_violates_dict": "True",
+  "A4_orig_solver_resid": {
+   "D1": 0.7286787571778673,
+   "D2": 1.8098592125124702,
+   "D3": 0.34960483889869254,
+   "D4": 2.5986970821761934e-17,
+   "D5": 0.5831346772355237,
+   "D6": 0.5831346772355237,
+   "D7": 1.6773272768111644
+  },
+  "GATE_A": true
+ },
+ "test_B": {
+  "n_samples": 800,
+  "n_solved": 785,
+  "id1_worst": 2.220446049250313e-15,
+  "id2_worst": 1.3322676295501878e-14,
+  "lam_cancel_worst": 5.773159728050814e-15,
+  "lam_closed_max": -0.0162132376763993,
+  "wrong_residual_formula_worst": 7.105427357601002e-15,
+  "n_sign_flips": 320,
+  "n_flips_guaranteed": 785,
+  "flip_example": {
+   "n": 2,
+   "LH": 1.9409067365594987,
+   "lam_w": 0.00042616605660783513,
+   "lam_closed": -1.7533621483302206,
+   "resid_pred": 1.7537883143868287,
+   "v": 3.295807169872246,
+   "w": 0.42231692918177455,
+   "r": 0.27326879389780595,
+   "D": 3.3957711364942127
+  },
+  "GATE_B1_identities": true,
+  "GATE_B2_cancellation": true,
+  "GATE_B3_wrong_residual": true,
+  "GATE_B4_artifact_flips": true,
+  "GATE_B": true
+ },
+ "test_B_symbolic_GATE": true,
+ "GATE_PASS": true,
+ "runtime_s": 5.9
+}

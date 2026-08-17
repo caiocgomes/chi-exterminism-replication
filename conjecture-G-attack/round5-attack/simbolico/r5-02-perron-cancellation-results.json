@@ -1,0 +1,108 @@
+{
+ "C0": [
+  [
+   2,
+   "OK",
+   0,
+   "exact at eps=eta=0 (Perron direction)"
+  ],
+  [
+   3,
+   "OK",
+   0,
+   "exact at eps=eta=0 (Perron direction)"
+  ]
+ ],
+ "C1C2": [
+  [
+   2,
+   "OK",
+   0,
+   "residual == -(eta lV + eps pH AHV) W_V/(1+rV), all eps,eta"
+  ],
+  [
+   3,
+   "OK",
+   0,
+   "residual == -(eta lV + eps pH AHV) W_V/(1+rV), all eps,eta"
+  ]
+ ],
+ "C3_operator": [
+  [
+   2,
+   "OK",
+   0,
+   "matrix shorthand rV/(1+rV) W = I is FALSE (|rV/(1+rV) W - I|_max = 0.163)"
+  ],
+  [
+   2,
+   "OK",
+   0,
+   "R(I-A)W - R(I-(1+rV)A)W = rV R A W (distributivity)"
+  ],
+  [
+   3,
+   "OK",
+   0,
+   "n=2 only"
+  ],
+  [
+   3,
+   "OK",
+   0,
+   "R(I-A)W - R(I-(1+rV)A)W = rV R A W (distributivity)"
+  ]
+ ],
+ "numeric": {
+  "n_solved": 123,
+  "n_tested": 123,
+  "worst_formula_mismatch": 1.475486399726833e-13,
+  "worst_eps0_residual": 1.475486399726833e-13,
+  "wedge_report": {
+   "rho0.9_eps0.0": {
+    "W_max_worst": 0.0,
+    "D4_worst": 0.0,
+    "D6_worst": 1.1435940434373217,
+    "n_viable": 38,
+    "n_trials": 120
+   },
+   "rho0.9_eps0.15": {
+    "W_max_worst": null,
+    "D4_worst": null,
+    "D6_worst": null,
+    "n_viable": 0,
+    "n_trials": 120
+   },
+   "rho0.99_eps0.0": {
+    "W_max_worst": 0.0,
+    "D4_worst": 0.0,
+    "D6_worst": 0.8368372287361143,
+    "n_viable": 45,
+    "n_trials": 120
+   },
+   "rho0.99_eps0.15": {
+    "W_max_worst": null,
+    "D4_worst": null,
+    "D6_worst": null,
+    "n_viable": 0,
+    "n_trials": 120
+   },
+   "rho0.999_eps0.0": {
+    "W_max_worst": 0.0,
+    "D4_worst": 0.0,
+    "D6_worst": 0.8746833872848596,
+    "n_viable": 37,
+    "n_trials": 120
+   },
+   "rho0.999_eps0.15": {
+    "W_max_worst": null,
+    "D4_worst": null,
+    "D6_worst": null,
+    "n_viable": 0,
+    "n_trials": 120
+   }
+  }
+ },
+ "GATE_PASS": true,
+ "runtime_s": 1071.0
+}

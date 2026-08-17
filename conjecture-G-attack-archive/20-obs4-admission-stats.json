@@ -1,0 +1,50 @@
+{
+  "5": {
+    "n_target": 200,
+    "n_attempted": 900,
+    "n_accepted": 200,
+    "n_econ_None": 41,
+    "n_max_share_violated": 222,
+    "n_solver_None": 211,
+    "n_r_degenerate": 11,
+    "n_sigma_negative": 0,
+    "n_chi_below_floor": 215,
+    "n_chi_degenerate": 0,
+    "n_dchi_fail": 0,
+    "acceptance_rate": 0.2222222222222222,
+    "elapsed_s": 43.402565240859985,
+    "timed_out": false
+  },
+  "10": {
+    "n_target": 100,
+    "n_attempted": 427,
+    "n_accepted": 100,
+    "n_econ_None": 1,
+    "n_max_share_violated": 33,
+    "n_solver_None": 105,
+    "n_r_degenerate": 17,
+    "n_sigma_negative": 0,
+    "n_chi_below_floor": 171,
+    "n_chi_degenerate": 0,
+    "n_dchi_fail": 0,
+    "acceptance_rate": 0.234192037470726,
+    "elapsed_s": 23.094749927520752,
+    "timed_out": false
+  },
+  "20": {
+    "n_target": 50,
+    "n_attempted": 435,
+    "n_accepted": 50,
+    "n_econ_None": 0,
+    "n_max_share_violated": 12,
+    "n_solver_None": 123,
+    "n_r_degenerate": 42,
+    "n_sigma_negative": 0,
+    "n_chi_below_floor": 208,
+    "n_chi_degenerate": 0,
+    "n_dchi_fail": 0,
+    "acceptance_rate": 0.11494252873563218,
+    "elapsed_s": 20.96347165107727,
+    "timed_out": false
+  }
+}

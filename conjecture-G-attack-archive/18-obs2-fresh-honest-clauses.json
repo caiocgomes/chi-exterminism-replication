@@ -1,0 +1,162 @@
+{
+  "n_safe_fresh": 493,
+  "n_fals_fresh": 0,
+  "clauses_results": [
+    {
+      "name": "CL_A: align >= 0.4484 AND S_V_ratio >= 1.001",
+      "clause": [
+        [
+          "align",
+          ">=",
+          0.4484
+        ],
+        [
+          "S_V_ratio",
+          ">=",
+          1.001
+        ]
+      ],
+      "tpr": 0.9046653144016227,
+      "fpr": 0.0,
+      "n_safe_pass": 446,
+      "n_fals_pass": 0
+    },
+    {
+      "name": "CL_B: align >= 0.4484 AND primitivity_gap >= 0.04189",
+      "clause": [
+        [
+          "align",
+          ">=",
+          0.4484
+        ],
+        [
+          "primitivity_gap",
+          ">=",
+          0.04189
+        ]
+      ],
+      "tpr": 0.8803245436105477,
+      "fpr": 0.0,
+      "n_safe_pass": 434,
+      "n_fals_pass": 0
+    },
+    {
+      "name": "CL_C: composto <= 0.8867 (1D, fechado)",
+      "clause": [
+        [
+          "composto",
+          "<=",
+          0.8867
+        ]
+      ],
+      "tpr": 0.2616632860040568,
+      "fpr": 0.0,
+      "n_safe_pass": 129,
+      "n_fals_pass": 0
+    },
+    {
+      "name": "CL_D: primitivity_gap >= 0.04189 (1D)",
+      "clause": [
+        [
+          "primitivity_gap",
+          ">=",
+          0.04189
+        ]
+      ],
+      "tpr": 0.8843813387423936,
+      "fpr": 0.0,
+      "n_safe_pass": 436,
+      "n_fals_pass": 0
+    },
+    {
+      "name": "CL_E: align >= 0.6931 (1D)",
+      "clause": [
+        [
+          "align",
+          ">=",
+          0.6931
+        ]
+      ],
+      "tpr": 0.9310344827586207,
+      "fpr": 0.0,
+      "n_safe_pass": 459,
+      "n_fals_pass": 0
+    },
+    {
+      "name": "CL_F: rho_VV <= 0.7984 (1D)",
+      "clause": [
+        [
+          "rho_VV",
+          "<=",
+          0.7984
+        ]
+      ],
+      "tpr": 0.8275862068965517,
+      "fpr": 0.0,
+      "n_safe_pass": 408,
+      "n_fals_pass": 0
+    },
+    {
+      "name": "CL_H: composto <= 0.8867 AND primitivity_gap >= 0.04189",
+      "clause": [
+        [
+          "composto",
+          "<=",
+          0.8867
+        ],
+        [
+          "primitivity_gap",
+          ">=",
+          0.04189
+        ]
+      ],
+      "tpr": 0.2434077079107505,
+      "fpr": 0.0,
+      "n_safe_pass": 120,
+      "n_fals_pass": 0
+    },
+    {
+      "name": "CL_I: composto <= 0.95 AND primitivity_gap >= 0.04189 (relax composto)",
+      "clause": [
+        [
+          "composto",
+          "<=",
+          0.95
+        ],
+        [
+          "primitivity_gap",
+          ">=",
+          0.04189
+        ]
+      ],
+      "tpr": 0.5496957403651116,
+      "fpr": 0.0,
+      "n_safe_pass": 271,
+      "n_fals_pass": 0
+    },
+    {
+      "name": "CL_J: align >= 0.4672 AND primitivity_gap >= 0.04189 AND composto <= 0.95 (3D)",
+      "clause": [
+        [
+          "align",
+          ">=",
+          0.4672
+        ],
+        [
+          "primitivity_gap",
+          ">=",
+          0.04189
+        ],
+        [
+          "composto",
+          "<=",
+          0.95
+        ]
+      ],
+      "tpr": 0.5496957403651116,
+      "fpr": 0.0,
+      "n_safe_pass": 271,
+      "n_fals_pass": 0
+    }
+  ]
+}

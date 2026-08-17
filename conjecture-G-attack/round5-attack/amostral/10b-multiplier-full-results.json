@@ -1,0 +1,59 @@
+{
+  "summary": {
+    "n_checked": 426,
+    "worst_relerr": 0.00096438980803433,
+    "median_relerr": 1.6728051394031271e-09,
+    "n_one_minus_lam_le0": 0,
+    "n_sign_mismatch": 0
+  },
+  "per_source": [
+    {
+      "label": "census",
+      "attempts": 700,
+      "n_checked": 187,
+      "deaths": {
+        "D_HB_LO": 407,
+        "D_VB_LO": 103,
+        "D_OUTER": 3
+      }
+    },
+    {
+      "label": "c2",
+      "attempts": 700,
+      "n_checked": 13,
+      "deaths": {
+        "D_VB_LO": 633,
+        "D_BTIL": 17,
+        "D_HB_LO": 37
+      }
+    },
+    {
+      "label": "corners28",
+      "attempts": 900,
+      "n_checked": 146,
+      "deaths": {
+        "D_VB_LO": 404,
+        "D_HB_LO": 336,
+        "D_OUTER": 11,
+        "D_BTIL": 3
+      }
+    },
+    {
+      "label": "violator_nbhd",
+      "attempts": 80,
+      "n_checked": 80,
+      "deaths": {}
+    }
+  ],
+  "violator_check": {
+    "lam_b": -9.929454571348424e-06,
+    "one_minus_lam": 1.0000099294545715,
+    "pred": -7.010417655665667e-07,
+    "fd": -7.010711455812668e-07,
+    "relerr": 4.190732265232094e-05,
+    "sign_match": true,
+    "chi0": 0.024813991864107914
+  },
+  "violator_death": null,
+  "seed": 7171
+}

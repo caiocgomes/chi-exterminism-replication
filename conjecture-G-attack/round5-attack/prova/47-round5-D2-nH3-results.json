@@ -1,0 +1,46 @@
+{
+  "nH3": {
+    "n_H": 3,
+    "n_viable": 65,
+    "n_attempts": 30000,
+    "n_D2_negative": 0,
+    "worst_factor_rel": 0.0,
+    "min_D2_over_g": 3.9017750245573044
+  },
+  "nH4": {
+    "n_H": 4,
+    "n_viable": 5,
+    "n_attempts": 30000,
+    "n_D2_negative": 0,
+    "worst_factor_rel": 0.0,
+    "min_D2_over_g": 5.068105249084236
+  },
+  "nH4_diag": {
+    "rho_HH": 0.9406575562076532,
+    "f_H_at_0": -0.9191660334133345,
+    "f_V_at_0": -0.5816421027673939,
+    "q_H_nonneg": false
+  },
+  "bperp_t09_death": {
+    "rH_max": 0.08139652822720822,
+    "f_min": -0.7525747398861327,
+    "f_max": 129.00100523553908,
+    "n_crossings": 1,
+    "at_rH_min": -0.7525747398861327,
+    "at_rH_max": 129.00100523553908,
+    "solver_maxouter500": false,
+    "gate_at_crossing": {
+      "r_H_star": 0.0680351855672379,
+      "p_H_nonneg": true,
+      "p_V_nonneg": true,
+      "rho_Btil": 0.9330506267653588,
+      "q_H_nonneg": true,
+      "res_H": 5.70765656959793e-13,
+      "res_numeraire": 0.01143468300472339,
+      "res_Vsum": 0.0,
+      "SigmaV": -0.041861340373242434,
+      "SigmaH": 0.8363049645407268,
+      "chi": -0.05269265068004025
+    }
+  }
+}

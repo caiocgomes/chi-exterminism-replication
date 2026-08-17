@@ -1,0 +1,14 @@
+{
+  "counterex_C2_base_primitivity_gap": 0.0263,
+  "counterex_C2_base_align": 0.4854,
+  "CL_B_threshold_primitivity_gap_operational": 0.045,
+  "CL_B_threshold_primitivity_gap_calibration_tight": 0.04189,
+  "CL_B_threshold_align": 0.45,
+  "C2_excluded_by_CL_B_op": true,
+  "C2_excluded_by_CL_B_tight": true,
+  "walks_falsifiers_max_primitivity_gap": 0.04189,
+  "walks_falsifiers_min_primitivity_gap": 0.01374,
+  "walks_FPR_at_thr_0.042": 0.0,
+  "walks_FPR_at_thr_0.045": 0.0,
+  "rationale": "CL_B thresholds picked to minimum gap between fals_max (0.04189) and safe_q05 (0.022). Operational round-up to 0.045 keeps all 173 walks excluded (0% FPR). Counterex C2.0 base (gap=0.026) is excluded \u2014 sanity confirmed."
+}

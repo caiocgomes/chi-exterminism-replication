@@ -1,0 +1,31 @@
+{
+  "n_equilibria": 1494,
+  "accepted_econ": 600,
+  "worst_identity_residuals": {
+    "I1": 5.073349275092949e-13,
+    "I2": 1.7560852740288467e-12,
+    "I3": 8.461352452596408e-16,
+    "full": 2.3349370270742543e-15
+  },
+  "Delta_negative_count": 0,
+  "exchange_term_signs": {
+    "pos": 773,
+    "neg": 721
+  },
+  "margin_min": 0.5807671208837129,
+  "margin_min_info": {
+    "eps": 0.1,
+    "chi0": 0.42355490310313293,
+    "margin": 0.5807671208837129,
+    "Ttil": 0.45060060051794704,
+    "Om_eta": 0.12003838820140086,
+    "vDelta_over_D2": 0.010128132164364883
+  },
+  "negpart_over_Ttil": {
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+  },
+  "adversarial": false,
+  "seed": 555
+}

@@ -1,0 +1,26 @@
+{
+  "accepted": 200,
+  "attempts": 1750,
+  "worst": {
+    "L1_order": 0.0,
+    "L1_spectral": 0.8789179336678078,
+    "L2_master": 4.853980056625906e-15,
+    "L4_rdotH": 3.732558016375056e-09,
+    "L4_rdotV": 4.3909980105090745e-09,
+    "L4_pdotH": 1.4176031313560665e-09,
+    "L4_pdotV": 2.208325256413897e-06
+  },
+  "l1_entrywise_violations": 0,
+  "resolvent_positivity_violations": 0,
+  "D2_signs": {
+    "pos": 600,
+    "neg": 0
+  },
+  "sign_implications_ok": "600/600",
+  "seed": 777,
+  "sympy": {
+    "master_identity": true,
+    "wa_cancellation": true
+  },
+  "GATE_PASS": true
+}
