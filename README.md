@@ -21,7 +21,7 @@ chi-exterminism-replication/
 
 ## Four-component replication package (Part II of the paper)
 
-1. Closed-form $B_i$ verification: `B_i_module.py`.
+1. Closed-form $B_i$ verification: `B_i_module.py`, plus the economy-level verification sweep of the Part-I rows of the paper Table (consolidated evidence): `B_i_verification_sweep.py` (seed 12345, 2,500 admissible economies per stratum n in {2,3}, zero violations across all three checks; results in `B_i_verification_sweep_results.json`).
 2. $\eta$-perturbation sweep, with the solver bug correction documented in the paper: `adversarial-search/`.
 3. $\varepsilon$-perturbation and joint $(\eta, \varepsilon)$ sweeps: `adversarial-search/`.
 4. Adversarial CMA-ES over $K_{\text{composite}}$ plus uniform sampling and linear-basket validation: `adversarial-search/` and `conjecture-G-attack/` (the round-5 battery records zero violations inside $K_{\text{composite}}$ across $374$ candidates, census $374/374$, plus a directed in-$K$ scan of $200/200$ with minimum margin $+0.18$).

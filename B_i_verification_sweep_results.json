@@ -1,0 +1,25 @@
+{
+  "protocol": "A_HH ~ U(0.05,0.25) entrywise (primitive by construction); b_H ~ U(0.5,1.5); c ~ U(0.05,0.30); l_H = c*U(0.2,0.5); viability: rho* in (1.05, 1/rho(A_HH)-0.05); economy-level counts over all i",
+  "seed": 12345,
+  "target_per_stratum": 2500,
+  "strata": {
+    "2": {
+      "tested": 2564,
+      "admissible": 2500,
+      "violations": {
+        "entrywise": [],
+        "strict_positive": [],
+        "scalar_offdiag": []
+      }
+    },
+    "3": {
+      "tested": 5385,
+      "admissible": 2500,
+      "violations": {
+        "entrywise": [],
+        "strict_positive": [],
+        "scalar_offdiag": []
+      }
+    }
+  }
+}
